@@ -6,7 +6,7 @@ Configuration management can be a pain. Many properties across many files, which
 Logical Components
 ==================
 
-A Liquorice Config system is made of two main components: Formatters and Configuration Spaces.
+A Liquorice Config system is made of two main components: Configuration Spaces and Formatters.
 
 ## Configuration Space
 
