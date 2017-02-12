@@ -37,7 +37,7 @@ applicationUrl = configSpace.getString("application.url", "http://localhost");  
 
 ### A Note on JSON Processing
 
-Yes, we JSON Configuration Spaces built on top of both GSON and Jackson. Glossing over the fact GSON and Jackson may have [performance benefits for different file sizes] (http://blog.takipi.com/the-ultimate-json-library-json-simple-vs-gson-vs-jackson-vs-json/), most of the time it doesn't make sense to have multiple libraries on your classpath for the same purpose, just because they're transitive. As such, we've provided implementations using both GSON and Jackson and recommend you depend on whichever of those libraries is already used by your project
+Yes, there are JSON Configuration Spaces built on top of multiple JSON processing libraries. Glossing over the fact libraries may have performance benefits for different file sizes, most of the time it doesn't make sense to have multiple libraries on your classpath for the same purpose, just because they're transitive. As such, we've provided implementations using some of the more common ones and recommend you depend on whichever of those libraries is already used by your project
 
 ### GsonFileConfigSpace
 
