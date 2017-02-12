@@ -97,6 +97,9 @@ final ConfigSpace configSpace = new PropertiesFileConfigSpace.Builder()
     .withFileChannel(...)
     .build();
 
-final Map<String> countries = configSpace.getObjectRequired("localization.values", Map.class);  // Will cause an exception because the value isn't actually a serialized Java Map, instead use:
+// Will cause an exception because the value isn't actually a serialized Java Map
+final Map<String> countries = configSpace.getObjectRequired("localization.values", Map.class);
 
-final String countries = configSpace.getObjectRequired("localization.values"); // to get the raw string, then post-process using whatever makes you feel good```
+// Instead use this to get the raw string, then post-process using whatever makes you feel good
+final String countries = configSpace.getObjectRequired("localization.values");
+```
