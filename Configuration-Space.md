@@ -13,7 +13,7 @@ Supported Configuration Spaces
 
 ## Memory-Based
 
-1. [MapConfigSpace] (https://github.com/LiquoriceLabs/liquorice-config/wiki/Configuration-Space#mapconfigspace)
+1. [MapConfigSpace](https://github.com/LiquoriceLabs/liquorice-config/wiki/Configuration-Space#mapconfigspace)
 
 ### MapConfigSpace
 
@@ -31,9 +31,9 @@ applicationUrl = configSpace.getString("application.url", "http://localhost");  
 
 ## File-Based
 
-1. [GsonFileConfigSpace] (https://github.com/LiquoriceLabs/liquorice-config/wiki/Configuration-Space#gsonfileconfigspace)
-2. [JacksonFileConfigSpace] (https://github.com/LiquoriceLabs/liquorice-config/wiki/Configuration-Space#jacksonfileconfigspace)
-3. [PropertiesFileConfigSpace] (https://github.com/LiquoriceLabs/liquorice-config/wiki/Configuration-Space#propertiesfileconfigspace)
+1. [GsonFileConfigSpace](https://github.com/LiquoriceLabs/liquorice-config/wiki/Configuration-Space#gsonfileconfigspace)
+2. [JacksonFileConfigSpace](https://github.com/LiquoriceLabs/liquorice-config/wiki/Configuration-Space#jacksonfileconfigspace)
+3. [PropertiesFileConfigSpace](https://github.com/LiquoriceLabs/liquorice-config/wiki/Configuration-Space#propertiesfileconfigspace)
 
 ### A Note on JSON Processing
 
